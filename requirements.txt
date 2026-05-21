@@ -1,0 +1,7 @@
+anthropic
+fastapi
+uvicorn[standard]
+python-multipart
+PyMuPDF
+python-dotenv
+truststore
